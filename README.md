@@ -83,6 +83,22 @@ npm install
 python main.py
 ```
 
+### 🖥️ PC接口简易UI
+新增 `web_ui.py`，可视化调用 `apis/xhs_pc_apis.py` 中全部 PC 端接口。
+
+启动方式：
+```bash
+python web_ui.py
+```
+浏览器打开：`http://127.0.0.1:5000`
+
+说明：
+- 先在“通用必要信息”填写 `cookies_str`（可自动读取 `.env` 中 `COOKIES`）和可选代理 `proxies`。
+- 下拉选择任意接口方法。
+- 根据接口会自适应展示必填/可选参数，按提示填写内容（`dict/list` 参数支持 JSON 文本输入）。
+- 点击“执行接口”即可查看返回结果。
+
+
 ### 🗝️注意事项
 - main.py中的代码是爬虫的入口，可以根据自己的需求进行修改
 - apis/xhs_pc_apis.py 中的代码包含了所有的api接口，可以根据自己的需求进行修改
@@ -134,5 +150,4 @@ python main.py
 过期请加作者主页wx
 update: 群聊已超过wx限制人数，只能通过邀请加入群聊，主页有wx
 <img width="1000" height="1450" alt="5355a0f82398ee2052f2e659328d737b" src="./author/group.jpg" />
-
 
